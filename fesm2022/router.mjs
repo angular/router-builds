@@ -1,5 +1,5 @@
 /**
- * @license Angular v21.2.26+sha-3f678c7
+ * @license Angular v21.2.26+sha-846174e
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -28,7 +28,7 @@ function mapToResolve(provider) {
   return (...params) => inject(provider).resolve(...params);
 }
 
-const VERSION = /* @__PURE__ */new Version('21.2.26+sha-3f678c7');
+const VERSION = /* @__PURE__ */new Version('21.2.26+sha-846174e');
 
 export { VERSION, mapToCanActivate, mapToCanActivateChild, mapToCanDeactivate, mapToCanMatch, mapToResolve };
 //# sourceMappingURL=router.mjs.map
