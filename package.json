@@ -1,6 +1,6 @@
 {
   "name": "@angular/router",
-  "version": "20.3.35+sha-2ad0a53",
+  "version": "20.3.35+sha-1611338",
   "description": "Angular - the routing library",
   "keywords": [
     "angular",
@@ -24,9 +24,9 @@
     "tslib": "^2.3.0"
   },
   "peerDependencies": {
-    "@angular/core": "20.3.35+sha-2ad0a53",
-    "@angular/common": "20.3.35+sha-2ad0a53",
-    "@angular/platform-browser": "20.3.35+sha-2ad0a53",
+    "@angular/core": "20.3.35+sha-1611338",
+    "@angular/common": "20.3.35+sha-1611338",
+    "@angular/platform-browser": "20.3.35+sha-1611338",
     "rxjs": "^6.5.3 || ^7.4.0"
   },
   "ng-update": {
