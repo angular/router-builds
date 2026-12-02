@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.0+sha-459f1d0
+ * @license Angular v22.4.0-next.0+sha-d6d41d0
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -7,7 +7,7 @@
 import { LocationStrategy, ViewportScroller, PlatformNavigation, PlatformLocation, ɵPRECOMMIT_HANDLER_SUPPORTED as _PRECOMMIT_HANDLER_SUPPORTED, Location, LOCATION_INITIALIZED, ɵNavigationAdapterForLocation as _NavigationAdapterForLocation, HashLocationStrategy, PathLocationStrategy } from '@angular/common';
 import * as i0 from '@angular/core';
 import { reflectComponentType, untracked, effect, assertInInjectionContext, inject, Injector, resourceFromSnapshots, signal, DestroyRef, computed, HostAttributeToken, linkedSignal, input, ɵINTERNAL_APPLICATION_ERROR_HANDLER as _INTERNAL_APPLICATION_ERROR_HANDLER, ɵRuntimeError as _RuntimeError, Renderer2, ElementRef, booleanAttribute, Service, HostListener, Input, Attribute, Directive, EventEmitter, ChangeDetectorRef, Output, ContentChildren, ɵisInParamsFunction as _isInParamsFunction, ResourceParamsStatus, createEnvironmentInjector, runInInjectionContext, EnvironmentInjector, Injectable, InjectionToken, ɵIS_HYDRATION_DOM_REUSE_ENABLED as _IS_HYDRATION_DOM_REUSE_ENABLED, NgZone, ApplicationRef, afterNextRender, ɵpromiseWithResolvers as _promiseWithResolvers, ɵpublishNonCoreGlobalUtil as _publishNonCoreGlobalUtil, makeEnvironmentProviders, APP_BOOTSTRAP_LISTENER, provideAppInitializer, ɵIS_ENABLED_BLOCKING_INITIAL_NAVIGATION as _IS_ENABLED_BLOCKING_INITIAL_NAVIGATION, provideEnvironmentInitializer, ɵperformanceMarkFeature as _performanceMarkFeature, ENVIRONMENT_INITIALIZER, NgModule } from '@angular/core';
-import { Router, NavigationStart, NavigationEnd, NavigationSkipped, NavigationCancel, NavigationError, NavigationCancellationCode, ROUTER_CONFIGURATION, isUrlTree, ActivatedRoute, StateManager, UrlSerializer, UrlTree, isActive, subsetMatchOptions, exactMatchOptions, switchTap, initializeActivatedRoute, RedirectCommand, RouterConfigLoader, IMPERATIVE_NAVIGATION, NavigationTransitions, NavigationSkippedCode, Scroll, BeforeRoutesRecognized, BeforeActivateRoutes, isRedirectingEvent, ROUTES, afterNextNavigation, NAVIGATION_ERROR_HANDLER, routeInjectorCleanup, ROUTE_INJECTOR_CLEANUP, RoutedComponentInputBinder, INPUT_BINDER, createViewTransition, CREATE_VIEW_TRANSITION, VIEW_TRANSITION_OPTIONS, ROUTER_RESOURCES_FEATURE, ROUTER_ERROR_BOUNDARY_HANDLER, stringifyEvent, DefaultUrlSerializer, ChildrenOutletContexts, RouterOutlet, ɵEmptyOutletComponent as _EmptyOutletComponent } from './_router-chunk.mjs';
+import { Router, NavigationStart, NavigationEnd, NavigationSkipped, NavigationCancel, NavigationError, NavigationCancellationCode, ROUTER_CONFIGURATION, isUrlTree, ActivatedRoute, StateManager, UrlSerializer, UrlTree, isActive, subsetMatchOptions, exactMatchOptions, switchTap, initializeActivatedRoute, RedirectCommand, hydrateRouteInjectors, hasUnloadedConfig, RouterConfigLoader, IMPERATIVE_NAVIGATION, NavigationTransitions, NavigationSkippedCode, Scroll, BeforeRoutesRecognized, BeforeActivateRoutes, isRedirectingEvent, ROUTES, afterNextNavigation, NAVIGATION_ERROR_HANDLER, routeInjectorCleanup, ROUTE_INJECTOR_CLEANUP, RoutedComponentInputBinder, INPUT_BINDER, createViewTransition, CREATE_VIEW_TRANSITION, VIEW_TRANSITION_OPTIONS, ROUTER_RESOURCES_FEATURE, ROUTER_ERROR_BOUNDARY_HANDLER, stringifyEvent, DefaultUrlSerializer, ChildrenOutletContexts, RouterOutlet, ɵEmptyOutletComponent as _EmptyOutletComponent } from './_router-chunk.mjs';
 import { Subject, of, from, pipe } from 'rxjs';
 import { mergeAll, catchError, filter, concatMap, mergeMap } from 'rxjs/operators';
 
@@ -148,7 +148,7 @@ class ReactiveRouterState {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: ReactiveRouterState,
     deps: [],
@@ -156,14 +156,14 @@ class ReactiveRouterState {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: ReactiveRouterState
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: ReactiveRouterState,
   decorators: [{
@@ -422,7 +422,7 @@ class RouterLink {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouterLink,
     deps: [{
@@ -443,7 +443,7 @@ class RouterLink {
   });
   static ɵdir = i0.ɵɵngDeclareDirective({
     minVersion: "17.1.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     type: RouterLink,
     isStandalone: true,
     selector: "[routerLink]",
@@ -555,7 +555,7 @@ class RouterLink {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: RouterLink,
   decorators: [{
@@ -770,7 +770,7 @@ class RouterLinkActive {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouterLinkActive,
     deps: [{
@@ -786,7 +786,7 @@ class RouterLinkActive {
   });
   static ɵdir = i0.ɵɵngDeclareDirective({
     minVersion: "14.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     type: RouterLinkActive,
     isStandalone: true,
     selector: "[routerLinkActive]",
@@ -810,7 +810,7 @@ class RouterLinkActive {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: RouterLinkActive,
   decorators: [{
@@ -1093,7 +1093,7 @@ class PreloadAllModules {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: PreloadAllModules,
     deps: [],
@@ -1101,14 +1101,14 @@ class PreloadAllModules {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: PreloadAllModules
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: PreloadAllModules,
   decorators: [{
@@ -1121,7 +1121,7 @@ class NoPreloading {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: NoPreloading,
     deps: [],
@@ -1129,14 +1129,14 @@ class NoPreloading {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: NoPreloading
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: NoPreloading,
   decorators: [{
@@ -1164,57 +1164,59 @@ class RouterPreloader {
   ngOnDestroy() {
     this.subscription?.unsubscribe();
   }
-  processRoutes(injector, routes) {
+  processRoutes(injector, routes, deferred) {
     const res = [];
     for (const route of routes) {
-      if (route.providers && !route._injector) {
-        route._injector = createEnvironmentInjector(route.providers, injector, typeof ngDevMode === 'undefined' || ngDevMode ? `Route: ${route.path}` : '');
+      const pendingConfig = hasUnloadedConfig(route);
+      let routeInjector;
+      let childInjector;
+      let routeDeferred;
+      if (deferred || pendingConfig) {
+        routeInjector = childInjector = injector;
+        routeDeferred = deferred ? {
+          baseInjector: deferred.baseInjector,
+          routes: [...deferred.routes, route]
+        } : {
+          baseInjector: injector,
+          routes: [route]
+        };
+      } else {
+        ({
+          routeInjector,
+          childInjector
+        } = hydrateRouteInjectors(route, injector));
       }
-      const injectorForCurrentRoute = route._injector ?? injector;
-      if (route._loadedNgModuleFactory && !route._loadedInjector) {
-        route._loadedInjector = route._loadedNgModuleFactory.create(injectorForCurrentRoute).injector;
-      }
-      const injectorForChildren = route._loadedInjector ?? injectorForCurrentRoute;
-      if (route.loadChildren && !route._loadedRoutes && route.canLoad === undefined || route.loadComponent && !route._loadedComponent) {
-        res.push(this.preloadConfig(injectorForCurrentRoute, route));
+      const preloadChildren = Boolean(route.loadChildren && !route._loadedRoutes && route.canLoad === undefined);
+      if (preloadChildren || route.loadComponent && !route._loadedComponent || pendingConfig) {
+        res.push(this.preloadConfig(routeInjector, route, preloadChildren, routeDeferred));
       }
       if (route.children || route._loadedRoutes) {
-        res.push(this.processRoutes(injectorForChildren, route.children ?? route._loadedRoutes));
+        res.push(this.processRoutes(childInjector, route.children ?? route._loadedRoutes, routeDeferred));
       }
     }
     return from(res).pipe(mergeAll());
   }
-  preloadConfig(injector, route) {
+  preloadConfig(injector, route, preloadChildren, deferred) {
     return this.preloadingStrategy.preload(route, () => {
       if (injector.destroyed) {
         return of(null);
       }
-      let loadedChildren$;
-      if (route.loadChildren && route.canLoad === undefined) {
-        loadedChildren$ = from(this.loader.loadChildren(injector, route));
-      } else {
-        loadedChildren$ = of(null);
+      const loaders = [];
+      if (hasUnloadedConfig(route)) {
+        loaders.push(from(this.loader.loadConfig(route)));
       }
-      const recursiveLoadChildren$ = loadedChildren$.pipe(mergeMap(config => {
-        if (config === null) {
-          return of(void 0);
-        }
-        route._loadedRoutes = config.routes;
-        route._loadedInjector = config.injector;
-        route._loadedNgModuleFactory = config.factory;
-        return this.processRoutes(config.injector ?? injector, config.routes);
-      }));
       if (route.loadComponent && !route._loadedComponent) {
-        const loadComponent$ = this.loader.loadComponent(injector, route);
-        return from([recursiveLoadChildren$, loadComponent$]).pipe(mergeAll());
-      } else {
-        return recursiveLoadChildren$;
+        loaders.push(from(this.loader.loadComponent(injector, route)));
       }
+      if (preloadChildren) {
+        loaders.push(from(this.loader.loadChildren(injector, route, deferred ? () => this.loader.hydrateRoutes(deferred) : undefined)).pipe(mergeMap(config => this.processRoutes(config.injector ?? injector, config.routes, config.injector ? undefined : deferred))));
+      }
+      return from(loaders).pipe(mergeAll());
     });
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouterPreloader,
     deps: [{
@@ -1230,7 +1232,7 @@ class RouterPreloader {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouterPreloader,
     providedIn: 'root'
@@ -1238,7 +1240,7 @@ class RouterPreloader {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: RouterPreloader,
   decorators: [{
@@ -1349,7 +1351,7 @@ class RouterScroller {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouterScroller,
     deps: "invalid",
@@ -1357,14 +1359,14 @@ class RouterScroller {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouterScroller
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: RouterScroller,
   decorators: [{
@@ -1722,7 +1724,7 @@ class NavigationStateManager extends StateManager {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: NavigationStateManager,
     deps: [],
@@ -1730,14 +1732,14 @@ class NavigationStateManager extends StateManager {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: NavigationStateManager
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: NavigationStateManager,
   decorators: [{
@@ -2031,7 +2033,7 @@ class RouterModule {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouterModule,
     deps: [],
@@ -2039,7 +2041,7 @@ class RouterModule {
   });
   static ɵmod = i0.ɵɵngDeclareNgModule({
     minVersion: "14.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouterModule,
     imports: [RouterOutlet, RouterLink, RouterLinkActive, _EmptyOutletComponent],
@@ -2047,14 +2049,14 @@ class RouterModule {
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouterModule
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: RouterModule,
   decorators: [{

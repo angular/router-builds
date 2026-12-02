@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.0+sha-459f1d0
+ * @license Angular v22.4.0-next.0+sha-d6d41d0
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -214,6 +214,11 @@ declare class DefaultTitleStrategy extends TitleStrategy {
     static ɵprov: i0.ɵɵInjectableDeclaration<any>;
 }
 
+interface DeferredInjector {
+    baseInjector: EnvironmentInjector;
+    routes: Route[];
+}
+
 /**
  * The DI token for a router configuration.
  *
@@ -228,11 +233,15 @@ declare const ROUTES: InjectionToken<Route[][]>;
 declare class RouterConfigLoader {
     private componentLoaders;
     private childrenLoaders;
+    private configLoaders;
     onLoadStartListener?: (r: Route) => void;
     onLoadEndListener?: (r: Route) => void;
     private readonly compiler;
+    private readonly environmentInjector;
+    loadConfig(route: Route): Promise<void>;
+    hydrateRoutes({ baseInjector, routes }: DeferredInjector): Promise<EnvironmentInjector>;
     loadComponent(injector: EnvironmentInjector, route: Route): Promise<Type<unknown>>;
-    loadChildren(parentInjector: Injector, route: Route): Promise<LoadedRouterConfig>;
+    loadChildren(parentInjector: Injector, route: Route, resolveParentInjector?: () => Promise<Injector>): Promise<LoadedRouterConfig>;
     static ɵfac: i0.ɵɵFactoryDeclaration<RouterConfigLoader, never>;
     static ɵprov: i0.ɵɵInjectableDeclaration<any>;
 }
@@ -244,7 +253,7 @@ declare class RouterConfigLoader {
  * in @angular-devkit/build-angular. If there are any updates to the contract here, it will require
  * an update to the extractor.
  */
-declare function loadChildren(route: Route, compiler: Compiler, parentInjector: Injector, onLoadEndListener?: (r: Route) => void): Promise<LoadedRouterConfig>;
+declare function loadChildren(route: Route, compiler: Compiler, parentInjector: Injector, onLoadEndListener?: (r: Route) => void, environmentInjector?: EnvironmentInjector, resolveParentInjector?: () => Promise<Injector>): Promise<LoadedRouterConfig>;
 
 /**
  * @description

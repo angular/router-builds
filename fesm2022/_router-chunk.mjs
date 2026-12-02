@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.0+sha-459f1d0
+ * @license Angular v22.4.0-next.0+sha-d6d41d0
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -328,7 +328,7 @@ function mapChildrenIntoArray(segment, fn) {
 class UrlSerializer {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: UrlSerializer,
     deps: [],
@@ -336,7 +336,7 @@ class UrlSerializer {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: UrlSerializer,
     factory: () => new DefaultUrlSerializer()
@@ -344,7 +344,7 @@ class UrlSerializer {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: UrlSerializer,
   decorators: [{
@@ -1029,7 +1029,7 @@ class ChildrenOutletContexts {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: ChildrenOutletContexts,
     deps: [{
@@ -1039,7 +1039,7 @@ class ChildrenOutletContexts {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: ChildrenOutletContexts,
     providedIn: 'root'
@@ -1047,7 +1047,7 @@ class ChildrenOutletContexts {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: ChildrenOutletContexts,
   decorators: [{
@@ -1594,7 +1594,7 @@ class RouterOutlet {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouterOutlet,
     deps: [],
@@ -1602,7 +1602,7 @@ class RouterOutlet {
   });
   static ɵdir = i0.ɵɵngDeclareDirective({
     minVersion: "17.1.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     type: RouterOutlet,
     isStandalone: true,
     selector: "router-outlet",
@@ -1635,7 +1635,7 @@ class RouterOutlet {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: RouterOutlet,
   decorators: [{
@@ -1789,7 +1789,7 @@ class RoutedComponentInputBinder {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RoutedComponentInputBinder,
     deps: "invalid",
@@ -1797,14 +1797,14 @@ class RoutedComponentInputBinder {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RoutedComponentInputBinder
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: RoutedComponentInputBinder,
   decorators: [{
@@ -1820,7 +1820,7 @@ i0.ɵɵngDeclareClassMetadata({
 class ɵEmptyOutletComponent {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: ɵEmptyOutletComponent,
     deps: [],
@@ -1828,7 +1828,7 @@ class ɵEmptyOutletComponent {
   });
   static ɵcmp = i0.ɵɵngDeclareComponent({
     minVersion: "14.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     type: ɵEmptyOutletComponent,
     isStandalone: true,
     selector: "ng-component",
@@ -1849,7 +1849,7 @@ class ɵEmptyOutletComponent {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: ɵEmptyOutletComponent,
   decorators: [{
@@ -2864,11 +2864,24 @@ function getRedirectResult(redirectTo, currentSnapshot, injector) {
   return firstValueFrom(wrapIntoObservable(runInInjectionContext(injector, () => redirectToFn(currentSnapshot))));
 }
 
+function hasUnloadedConfig(route) {
+  return Boolean(route.loadConfig && !route._configLoaded);
+}
 function getOrCreateRouteInjectorIfNeeded(route, currentInjector) {
   if (route.providers && !route._injector) {
-    route._injector = createEnvironmentInjector(route.providers, currentInjector, `Route: ${route.path}`);
+    route._injector = createEnvironmentInjector(route.providers, currentInjector, typeof ngDevMode === 'undefined' || ngDevMode ? `Route: ${route.path}` : '');
   }
   return route._injector ?? currentInjector;
+}
+function hydrateRouteInjectors(route, parentInjector) {
+  const routeInjector = getOrCreateRouteInjectorIfNeeded(route, parentInjector);
+  if (route._loadedNgModuleFactory && !route._loadedInjector) {
+    route._loadedInjector = route._loadedNgModuleFactory.create(routeInjector).injector;
+  }
+  return {
+    routeInjector,
+    childInjector: route._loadedInjector ?? routeInjector
+  };
 }
 function validateConfig(config, parentPath = '', requireStandaloneComponents = false) {
   for (let i = 0; i < config.length; i++) {
@@ -2882,6 +2895,21 @@ function assertStandalone(fullPath, component) {
     throw new _RuntimeError(4014, `Invalid configuration of route '${fullPath}'. You are using 'loadComponent' with a module, ` + `but it must be used with standalone components. Use 'loadChildren' instead.`);
   } else if (component && !isStandalone(component)) {
     throw new _RuntimeError(4014, `Invalid configuration of route '${fullPath}'. The component must be standalone.`);
+  }
+}
+const ALLOWED_LOADED_CONFIG_KEYS = /* @__PURE__ */new Set(['title', 'errorComponent', 'canActivate', 'canActivateChild', 'canDeactivate', 'resolve', 'resources', 'runGuardsAndResolvers', 'providers']);
+function validateLoadedConfig(route, config) {
+  const path = route.path ?? '';
+  if (!config || typeof config !== 'object' || Array.isArray(config)) {
+    throw new _RuntimeError(4014, `Invalid configuration of route '${path}': 'loadConfig' must return an object.`);
+  }
+  for (const key of Object.keys(config)) {
+    if (!ALLOWED_LOADED_CONFIG_KEYS.has(key)) {
+      throw new _RuntimeError(4014, `Invalid configuration of route '${path}': property '${key}' cannot be returned from 'loadConfig'.`);
+    }
+    if (route[key] !== undefined) {
+      throw new _RuntimeError(4014, `Invalid configuration of route '${path}': property '${key}' is already defined on the route and cannot be overridden by 'loadConfig'.`);
+    }
   }
 }
 function validateNode(route, fullPath, requireStandaloneComponents) {
@@ -2916,6 +2944,9 @@ function validateNode(route, fullPath, requireStandaloneComponents) {
     }
     if (route.component && route.loadComponent) {
       throw new _RuntimeError(4014, `Invalid configuration of route '${fullPath}': component and loadComponent cannot be used together`);
+    }
+    if (route.loadConfig && route.redirectTo !== undefined) {
+      throw new _RuntimeError(4014, `Invalid configuration of route '${fullPath}': redirectTo and loadConfig cannot be used together`);
     }
     if (route.redirectTo) {
       if (route.component || route.loadComponent) {
@@ -2995,7 +3026,7 @@ function createPreMatchRouteSnapshot(snapshot) {
 }
 function matchWithChecks(segmentGroup, route, segments, injector, urlSerializer, createSnapshot, abortSignal) {
   const result = match(segmentGroup, route, segments);
-  if (!result.matched) {
+  if (!result.matched || !route.canMatch || route.canMatch.length === 0) {
     return of(result);
   }
   const currentSnapshot = createPreMatchRouteSnapshot(createSnapshot(result));
@@ -3123,6 +3154,8 @@ class Recognizer {
   abortSignal;
   applyRedirects;
   absoluteRedirectCount = 0;
+  deferredInjectors = new WeakMap();
+  hadUnloadedConfig = false;
   allowRedirects = true;
   queryParams;
   constructor(injector, configLoader, rootComponentType, config, urlTree, paramsInheritanceStrategy, urlSerializer, abortSignal) {
@@ -3149,6 +3182,9 @@ class Recognizer {
       rootSnapshot
     } = await this.match(rootSegmentGroup);
     const rootNode = new TreeNode(rootSnapshot, children);
+    if (this.hadUnloadedConfig) {
+      await this.loadConfigsAndHydrateTree(rootNode);
+    }
     const routeState = new RouterStateSnapshot('', rootNode);
     const tree = createUrlTreeFromSnapshot(rootSnapshot, [], this.urlTree.queryParams, this.urlTree.fragment);
     tree.queryParams = this.urlTree.queryParams;
@@ -3159,6 +3195,7 @@ class Recognizer {
     };
   }
   async match(rootSegmentGroup) {
+    this.hadUnloadedConfig = false;
     const rootSnapshot = new ActivatedRouteSnapshot([], Object.freeze({}), this.queryParams, this.urlTree.fragment, Object.freeze({}), PRIMARY_OUTLET, this.rootComponentType, null, {}, this.injector);
     const children = await this.processSegmentGroup(this.injector, this.config, rootSegmentGroup, PRIMARY_OUTLET, rootSnapshot);
     if (children instanceof AbsoluteRedirect) {
@@ -3219,9 +3256,10 @@ class Recognizer {
     return mergedChildren;
   }
   async processSegment(injector, routes, segmentGroup, segments, outlet, allowRedirects, parentRoute) {
+    const isDeferred = this.deferredInjectors.has(parentRoute);
     for (const r of routes) {
       try {
-        const result = await this.processSegmentAgainstRoute(r._injector ?? injector, routes, r, segmentGroup, segments, outlet, allowRedirects, parentRoute);
+        const result = await this.processSegmentAgainstRoute(isDeferred ? injector : r._injector ?? injector, routes, r, segmentGroup, segments, outlet, allowRedirects, parentRoute);
         if (result instanceof NoMatch) {
           continue;
         }
@@ -3281,6 +3319,8 @@ class Recognizer {
     if (this.abortSignal.aborted) {
       throw new Error(this.abortSignal.reason);
     }
+    const parentDeferred = this.deferredInjectors.get(parentRoute);
+    const deferInjector = Boolean(parentDeferred) || hasUnloadedConfig(route);
     const createSnapshot = result => this.createSnapshot(injector, route, result.consumedSegments, result.parameters, parentRoute);
     const result = await firstValueFrom(matchWithChecks(rawSegment, route, segments, injector, this.urlSerializer, createSnapshot, this.abortSignal));
     if (route.path === '**') {
@@ -3289,10 +3329,22 @@ class Recognizer {
     if (!result?.matched) {
       return new NoMatch();
     }
-    injector = getOrCreateRouteInjectorIfNeeded(route, injector);
+    let deferred;
+    if (deferInjector) {
+      this.hadUnloadedConfig = true;
+      deferred = parentDeferred ? {
+        baseInjector: parentDeferred.baseInjector,
+        routes: [...parentDeferred.routes, route]
+      } : {
+        baseInjector: injector,
+        routes: [route]
+      };
+    } else {
+      injector = getOrCreateRouteInjectorIfNeeded(route, injector);
+    }
     const {
       routes: childConfig
-    } = await this.getChildConfig(injector, route, segments);
+    } = await this.getChildConfig(injector, route, segments, deferred);
     const childInjector = route._loadedInjector ?? injector;
     const {
       parameters,
@@ -3300,6 +3352,9 @@ class Recognizer {
       remainingSegments
     } = result;
     const snapshot = this.createSnapshot(injector, route, consumedSegments, parameters, parentRoute);
+    if (deferred && !route._loadedInjector) {
+      this.deferredInjectors.set(snapshot, deferred);
+    }
     const matchedOnOutlet = getOutlet(route) === outlet;
     const {
       segmentGroup,
@@ -3327,7 +3382,7 @@ class Recognizer {
     }
     return new TreeNode(snapshot, child instanceof TreeNode ? [child] : []);
   }
-  async getChildConfig(injector, route, segments) {
+  async getChildConfig(injector, route, segments, deferred) {
     if (route.children) {
       return {
         routes: route.children,
@@ -3337,7 +3392,7 @@ class Recognizer {
     if (route.loadChildren) {
       if (route._loadedRoutes !== undefined) {
         const ngModuleFactory = route._loadedNgModuleFactory;
-        if (ngModuleFactory && !route._loadedInjector) {
+        if (!deferred && ngModuleFactory && !route._loadedInjector) {
           route._loadedInjector = ngModuleFactory.create(injector).injector;
         }
         return {
@@ -3350,7 +3405,10 @@ class Recognizer {
       }
       const shouldLoadResult = await firstValueFrom(runCanLoadGuards(injector, route, segments, this.urlSerializer, this.abortSignal));
       if (shouldLoadResult) {
-        const cfg = await this.configLoader.loadChildren(injector, route);
+        const cfg = await this.configLoader.loadChildren(injector, route, deferred ? () => this.configLoader.hydrateRoutes(deferred) : undefined);
+        if (this.abortSignal.aborted) {
+          throw new Error(this.abortSignal.reason);
+        }
         route._loadedRoutes = cfg.routes;
         route._loadedInjector = cfg.injector;
         route._loadedNgModuleFactory = cfg.factory;
@@ -3362,6 +3420,36 @@ class Recognizer {
       routes: [],
       injector
     };
+  }
+  async loadConfigsAndHydrateTree(rootNode) {
+    const loads = [];
+    const collect = node => {
+      const route = node.value.routeConfig;
+      if (route && hasUnloadedConfig(route)) {
+        loads.push(this.configLoader.loadConfig(route));
+      }
+      node.children.forEach(collect);
+    };
+    collect(rootNode);
+    if (loads.length > 0) {
+      await Promise.all(loads);
+      if (this.abortSignal.aborted) {
+        throw new Error(this.abortSignal.reason);
+      }
+    }
+    const hydrate = (node, injector) => {
+      const route = node.value.routeConfig;
+      if (route) {
+        const hydrated = hydrateRouteInjectors(route, injector);
+        node.value._environmentInjector = hydrated.routeInjector;
+        node.value._resolve = getResolve(route);
+        injector = hydrated.childInjector;
+      }
+      for (const child of node.children) {
+        hydrate(child, injector);
+      }
+    };
+    hydrate(rootNode, this.injector);
   }
 }
 function sortActivatedRouteSnapshots(nodes) {
@@ -3533,7 +3621,7 @@ class TitleStrategy {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: TitleStrategy,
     deps: [],
@@ -3541,7 +3629,7 @@ class TitleStrategy {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: TitleStrategy,
     factory: () => inject(DefaultTitleStrategy)
@@ -3549,7 +3637,7 @@ class TitleStrategy {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: TitleStrategy,
   decorators: [{
@@ -3573,7 +3661,7 @@ class DefaultTitleStrategy extends TitleStrategy {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: DefaultTitleStrategy,
     deps: [{
@@ -3583,7 +3671,7 @@ class DefaultTitleStrategy extends TitleStrategy {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: DefaultTitleStrategy,
     providedIn: 'root'
@@ -3591,7 +3679,7 @@ class DefaultTitleStrategy extends TitleStrategy {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: DefaultTitleStrategy,
   decorators: [{
@@ -3613,9 +3701,55 @@ const ROUTES = new InjectionToken(typeof ngDevMode !== 'undefined' && ngDevMode 
 class RouterConfigLoader {
   componentLoaders = new WeakMap();
   childrenLoaders = new WeakMap();
+  configLoaders = new WeakMap();
   onLoadStartListener;
   onLoadEndListener;
   compiler = inject(Compiler);
+  environmentInjector = inject(EnvironmentInjector);
+  loadConfig(route) {
+    let loader = this.configLoaders.get(route);
+    if (loader) {
+      return loader;
+    } else if (route._configLoaded) {
+      return Promise.resolve();
+    }
+    if (this.onLoadStartListener) {
+      this.onLoadStartListener(route);
+    }
+    loader = (async () => {
+      try {
+        const loaded = await runInInjectionContext(this.environmentInjector, () => route.loadConfig());
+        const config = await maybeResolveResources(_maybeUnwrapDefaultExport(loaded));
+        if (this.onLoadEndListener) {
+          this.onLoadEndListener(route);
+        }
+        (typeof ngDevMode === 'undefined' || ngDevMode) && validateLoadedConfig(route, config);
+        Object.assign(route, config);
+        route._configLoaded = true;
+      } finally {
+        this.configLoaders.delete(route);
+      }
+    })();
+    this.configLoaders.set(route, loader);
+    return loader;
+  }
+  async hydrateRoutes({
+    baseInjector,
+    routes
+  }) {
+    const loads = routes.filter(hasUnloadedConfig).map(r => this.loadConfig(r));
+    if (loads.length > 0) {
+      await Promise.all(loads);
+    }
+    if (this.environmentInjector.destroyed || baseInjector.destroyed) {
+      throw new Error(typeof ngDevMode === 'undefined' || ngDevMode ? 'Cannot hydrate routes because the parent injector has been destroyed.' : '');
+    }
+    let injector = baseInjector;
+    for (const route of routes) {
+      injector = hydrateRouteInjectors(route, injector).childInjector;
+    }
+    return injector;
+  }
   async loadComponent(injector, route) {
     if (this.componentLoaders.get(route)) {
       return this.componentLoaders.get(route);
@@ -3642,13 +3776,14 @@ class RouterConfigLoader {
     this.componentLoaders.set(route, loader);
     return loader;
   }
-  loadChildren(parentInjector, route) {
+  loadChildren(parentInjector, route, resolveParentInjector) {
     if (this.childrenLoaders.get(route)) {
       return this.childrenLoaders.get(route);
     } else if (route._loadedRoutes) {
       return Promise.resolve({
         routes: route._loadedRoutes,
-        injector: route._loadedInjector
+        injector: route._loadedInjector,
+        factory: route._loadedNgModuleFactory
       });
     }
     if (this.onLoadStartListener) {
@@ -3656,7 +3791,7 @@ class RouterConfigLoader {
     }
     const loader = (async () => {
       try {
-        const result = await loadChildren(route, this.compiler, parentInjector, this.onLoadEndListener);
+        const result = await loadChildren(route, this.compiler, parentInjector, this.onLoadEndListener, this.environmentInjector, resolveParentInjector);
         route._loadedRoutes = result.routes;
         route._loadedInjector = result.injector;
         route._loadedNgModuleFactory = result.factory;
@@ -3670,7 +3805,7 @@ class RouterConfigLoader {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouterConfigLoader,
     deps: [],
@@ -3678,21 +3813,21 @@ class RouterConfigLoader {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouterConfigLoader
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: RouterConfigLoader,
   decorators: [{
     type: Service
   }]
 });
-async function loadChildren(route, compiler, parentInjector, onLoadEndListener) {
+async function loadChildren(route, compiler, parentInjector, onLoadEndListener, environmentInjector, resolveParentInjector) {
   const loaded = await wrapIntoPromise(runInInjectionContext(parentInjector, () => route.loadChildren()));
   const t = await maybeResolveResources(_maybeUnwrapDefaultExport(loaded));
   let factoryOrRoutes;
@@ -3712,6 +3847,9 @@ async function loadChildren(route, compiler, parentInjector, onLoadEndListener) 
     rawRoutes = factoryOrRoutes;
     requireStandaloneComponents = true;
   } else {
+    if (resolveParentInjector) {
+      parentInjector = await resolveParentInjector();
+    }
     injector = factoryOrRoutes.create(parentInjector).injector;
     factory = factoryOrRoutes;
     rawRoutes = injector.get(ROUTES, [], {
@@ -3741,7 +3879,7 @@ async function maybeResolveResources(value) {
 class UrlHandlingStrategy {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: UrlHandlingStrategy,
     deps: [],
@@ -3749,7 +3887,7 @@ class UrlHandlingStrategy {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: UrlHandlingStrategy,
     factory: () => inject(DefaultUrlHandlingStrategy)
@@ -3757,7 +3895,7 @@ class UrlHandlingStrategy {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: UrlHandlingStrategy,
   decorators: [{
@@ -3779,7 +3917,7 @@ class DefaultUrlHandlingStrategy {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: DefaultUrlHandlingStrategy,
     deps: [],
@@ -3787,14 +3925,14 @@ class DefaultUrlHandlingStrategy {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: DefaultUrlHandlingStrategy
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: DefaultUrlHandlingStrategy,
   decorators: [{
@@ -4204,7 +4342,7 @@ class NavigationTransitions {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: NavigationTransitions,
     deps: [],
@@ -4212,14 +4350,14 @@ class NavigationTransitions {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: NavigationTransitions
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: NavigationTransitions,
   decorators: [{
@@ -4307,7 +4445,7 @@ function destroyDetachedRouteHandle(handle) {
 class RouteReuseStrategy {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouteReuseStrategy,
     deps: [],
@@ -4315,7 +4453,7 @@ class RouteReuseStrategy {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: RouteReuseStrategy,
     factory: () => inject(DefaultRouteReuseStrategy)
@@ -4323,7 +4461,7 @@ class RouteReuseStrategy {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: RouteReuseStrategy,
   decorators: [{
@@ -4354,7 +4492,7 @@ class BaseRouteReuseStrategy {
 class DefaultRouteReuseStrategy extends BaseRouteReuseStrategy {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: DefaultRouteReuseStrategy,
     deps: [],
@@ -4362,14 +4500,14 @@ class DefaultRouteReuseStrategy extends BaseRouteReuseStrategy {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: DefaultRouteReuseStrategy
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: DefaultRouteReuseStrategy,
   decorators: [{
@@ -4448,7 +4586,7 @@ class StateManager {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: StateManager,
     deps: [],
@@ -4456,7 +4594,7 @@ class StateManager {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: StateManager,
     factory: () => inject(HistoryStateManager)
@@ -4464,7 +4602,7 @@ class StateManager {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: StateManager,
   decorators: [{
@@ -4589,7 +4727,7 @@ class HistoryStateManager extends StateManager {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: HistoryStateManager,
     deps: [],
@@ -4597,14 +4735,14 @@ class HistoryStateManager extends StateManager {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: HistoryStateManager
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: HistoryStateManager,
   decorators: [{
@@ -4903,7 +5041,7 @@ class Router {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: Router,
     deps: [],
@@ -4911,14 +5049,14 @@ class Router {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.0+sha-459f1d0",
+    version: "22.4.0-next.0+sha-d6d41d0",
     ngImport: i0,
     type: Router
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.0+sha-459f1d0",
+  version: "22.4.0-next.0+sha-d6d41d0",
   ngImport: i0,
   type: Router,
   decorators: [{
@@ -4935,5 +5073,5 @@ function validateCommands(commands) {
   }
 }
 
-export { ActivatedRoute, ActivatedRouteSnapshot, ActivationEnd, ActivationStart, BaseRouteReuseStrategy, BeforeActivateRoutes, BeforeRoutesRecognized, CREATE_VIEW_TRANSITION, ChildActivationEnd, ChildActivationStart, ChildrenOutletContexts, DefaultTitleStrategy, DefaultUrlSerializer, EventType, GuardsCheckEnd, GuardsCheckStart, IMPERATIVE_NAVIGATION, INPUT_BINDER, NAVIGATION_ERROR_HANDLER, NavigationCancel, NavigationCancellationCode, NavigationEnd, NavigationError, NavigationSkipped, NavigationSkippedCode, NavigationStart, NavigationTransitions, OutletContext, PRIMARY_OUTLET, ROUTER_CONFIGURATION, ROUTER_ERROR_BOUNDARY_HANDLER, ROUTER_OUTLET_DATA, ROUTER_RESOURCES_FEATURE, ROUTES, ROUTE_INJECTOR_CLEANUP, RedirectCommand, ResolveEnd, ResolveStart, RouteConfigLoadEnd, RouteConfigLoadStart, RouteReuseStrategy, RoutedComponentInputBinder, Router, RouterConfigLoader, RouterEvent, RouterOutlet, RouterState, RouterStateSnapshot, RoutesRecognized, Scroll, StateManager, TitleStrategy, UrlHandlingStrategy, UrlSegment, UrlSegmentGroup, UrlSerializer, UrlTree, VIEW_TRANSITION_OPTIONS, afterNextNavigation, containsTree, convertToParamMap, createUrlTreeFromSnapshot, createViewTransition, defaultUrlMatcher, destroyDetachedRouteHandle, exactMatchOptions, initializeActivatedRoute, isActive, isRedirectingEvent, isUrlTree, loadChildren, routeInjectorCleanup, stringifyEvent, subsetMatchOptions, switchTap, ɵEmptyOutletComponent };
+export { ActivatedRoute, ActivatedRouteSnapshot, ActivationEnd, ActivationStart, BaseRouteReuseStrategy, BeforeActivateRoutes, BeforeRoutesRecognized, CREATE_VIEW_TRANSITION, ChildActivationEnd, ChildActivationStart, ChildrenOutletContexts, DefaultTitleStrategy, DefaultUrlSerializer, EventType, GuardsCheckEnd, GuardsCheckStart, IMPERATIVE_NAVIGATION, INPUT_BINDER, NAVIGATION_ERROR_HANDLER, NavigationCancel, NavigationCancellationCode, NavigationEnd, NavigationError, NavigationSkipped, NavigationSkippedCode, NavigationStart, NavigationTransitions, OutletContext, PRIMARY_OUTLET, ROUTER_CONFIGURATION, ROUTER_ERROR_BOUNDARY_HANDLER, ROUTER_OUTLET_DATA, ROUTER_RESOURCES_FEATURE, ROUTES, ROUTE_INJECTOR_CLEANUP, RedirectCommand, ResolveEnd, ResolveStart, RouteConfigLoadEnd, RouteConfigLoadStart, RouteReuseStrategy, RoutedComponentInputBinder, Router, RouterConfigLoader, RouterEvent, RouterOutlet, RouterState, RouterStateSnapshot, RoutesRecognized, Scroll, StateManager, TitleStrategy, UrlHandlingStrategy, UrlSegment, UrlSegmentGroup, UrlSerializer, UrlTree, VIEW_TRANSITION_OPTIONS, afterNextNavigation, containsTree, convertToParamMap, createUrlTreeFromSnapshot, createViewTransition, defaultUrlMatcher, destroyDetachedRouteHandle, exactMatchOptions, hasUnloadedConfig, hydrateRouteInjectors, initializeActivatedRoute, isActive, isRedirectingEvent, isUrlTree, loadChildren, routeInjectorCleanup, stringifyEvent, subsetMatchOptions, switchTap, ɵEmptyOutletComponent };
 //# sourceMappingURL=_router-chunk.mjs.map
