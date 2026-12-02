@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.0+sha-e937d13
+ * @license Angular v22.4.0-next.0+sha-ba36817
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
