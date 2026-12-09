@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.0+sha-2d733bf
+ * @license Angular v22.4.0-next.0+sha-8438be1
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -738,6 +738,25 @@ interface RouterConfigOptions {
      * if an error occurs.
      */
     resolveNavigationPromiseOnError?: boolean;
+    /**
+     * Configures when the router invokes `Route.loadComponent` callbacks during navigation.
+     *
+     * * `'deferred'` - (Default) Starts loading components after guards and resolvers
+     *   complete, before route activation.
+     * * `'onRecognize'` - Starts loading all matched routes' components in parallel once the
+     *   recognizer finishes matching the URL (after redirects and `canMatch` guards resolve),
+     *   running concurrently with guards and resolvers.
+     * * `'onMatch'` - Starts loading a route's component as soon as that route matches (after its
+     *   `canMatch` guards pass), running concurrently with `loadChildren` and child route matching.
+     *   Components may be fetched speculatively if a child route later fails to match or redirects.
+     *
+     * In all modes, components are not instantiated until all guards and resolvers succeed.
+     * When using `'onRecognize'` or `'onMatch'`, `loadComponent` runs in the root environment
+     * injector rather than the route's injector.
+     *
+     * @publicApi 22.4
+     */
+    componentLoadStrategy?: 'deferred' | 'onRecognize' | 'onMatch';
 }
 /**
  * Configuration options for the scrolling feature which can be used with `withInMemoryScrolling`
