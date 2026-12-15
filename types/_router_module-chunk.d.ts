@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.1+sha-1a4fcb9
+ * @license Angular v22.4.0-next.1+sha-ada5922
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -1363,7 +1363,14 @@ declare function destroyDetachedRouteHandle(handle: DetachedRouteHandle): void;
  * @publicApi
  */
 declare abstract class RouteReuseStrategy {
-    /** Determines if this route (and its subtree) should be detached to be reused later */
+    /**
+     * Determines if this route (and its subtree) should be detached to be reused later.
+     *
+     * Note: A detached route keeps its original component injector. Detach any ancestor whose
+     * component `providers` the route depends on as well.
+     *
+     * @see [Creating a custom route reuse strategy](guide/routing/customizing-route-behavior#creating-a-custom-route-reuse-strategy)
+     */
     abstract shouldDetach(route: ActivatedRouteSnapshot): boolean;
     /**
      * Stores the detached route.
