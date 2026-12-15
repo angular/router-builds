@@ -1,6 +1,6 @@
 {
   "name": "@angular/router",
-  "version": "22.4.0-next.1+sha-ac5ebc9",
+  "version": "22.4.0-next.1+sha-f3dde87",
   "description": "Angular - the routing library",
   "keywords": [
     "angular",
@@ -27,9 +27,9 @@
     "@types/dom-navigation": "^1.0.5"
   },
   "peerDependencies": {
-    "@angular/core": "22.4.0-next.1+sha-ac5ebc9",
-    "@angular/common": "22.4.0-next.1+sha-ac5ebc9",
-    "@angular/platform-browser": "22.4.0-next.1+sha-ac5ebc9",
+    "@angular/core": "22.4.0-next.1+sha-f3dde87",
+    "@angular/common": "22.4.0-next.1+sha-f3dde87",
+    "@angular/platform-browser": "22.4.0-next.1+sha-f3dde87",
     "rxjs": "^6.5.3 || ^7.4.0"
   },
   "ng-update": {
