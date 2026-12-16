@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.1+sha-3a20f40
+ * @license Angular v22.4.0-next.1+sha-a0d3579
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -2076,7 +2076,11 @@ interface ResourceContext {
      */
     fragment: Signal<string | null>;
     /**
-     * Data provided in the route configuration.
+     * Static and resolved data for this route (respecting `paramsInheritanceStrategy`).
+     *
+     * Read this signal inside a resource's `params` function (or a `computed` read by `params`)
+     * rather than synchronously in the `resources` function body, as route resolvers may still be
+     * running in parallel.
      *
      * @developerPreview 22.2
      */
@@ -2084,9 +2088,9 @@ interface ResourceContext {
     /**
      * Resources inherited from ancestor routes, keyed by name.
      *
-     * Read this signal inside a reactive context such as a resource's `params` function (for example,
-     * with `chain(ctx.resources()['user'])`) rather than synchronously in the `resources` function
-     * body, as ancestor `resources` functions may still be initializing asynchronously.
+     * Read this signal inside a resource's `params` function (or a `computed` read by `params`, for
+     * example with `chain(ctx.resources()['user'])`) rather than synchronously in the `resources`
+     * function body, as ancestor `resources` functions may still be initializing asynchronously.
      *
      * @developerPreview 22.3
      */
