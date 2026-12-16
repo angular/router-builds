@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.1+sha-8925fa5
+ * @license Angular v22.4.0-next.1+sha-5b16d21
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -238,6 +238,7 @@ declare class RouterConfigLoader {
     onLoadEndListener?: (r: Route) => void;
     private readonly compiler;
     private readonly environmentInjector;
+    private load;
     loadConfig(route: Route): Promise<void>;
     hydrateRoutes({ baseInjector, routes }: DeferredInjector): Promise<EnvironmentInjector>;
     loadComponent(injector: EnvironmentInjector, route: Route): Promise<Type<unknown>>;

@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.1+sha-8925fa5
+ * @license Angular v22.4.0-next.1+sha-5b16d21
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -328,7 +328,7 @@ function mapChildrenIntoArray(segment, fn) {
 class UrlSerializer {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: UrlSerializer,
     deps: [],
@@ -336,7 +336,7 @@ class UrlSerializer {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: UrlSerializer,
     factory: () => new DefaultUrlSerializer()
@@ -344,7 +344,7 @@ class UrlSerializer {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: UrlSerializer,
   decorators: [{
@@ -1029,7 +1029,7 @@ class ChildrenOutletContexts {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: ChildrenOutletContexts,
     deps: [{
@@ -1039,7 +1039,7 @@ class ChildrenOutletContexts {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: ChildrenOutletContexts,
     providedIn: 'root'
@@ -1047,7 +1047,7 @@ class ChildrenOutletContexts {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: ChildrenOutletContexts,
   decorators: [{
@@ -1607,7 +1607,7 @@ class RouterOutlet {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: RouterOutlet,
     deps: [],
@@ -1615,7 +1615,7 @@ class RouterOutlet {
   });
   static ɵdir = i0.ɵɵngDeclareDirective({
     minVersion: "17.1.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     type: RouterOutlet,
     isStandalone: true,
     selector: "router-outlet",
@@ -1648,7 +1648,7 @@ class RouterOutlet {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: RouterOutlet,
   decorators: [{
@@ -1802,7 +1802,7 @@ class RoutedComponentInputBinder {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: RoutedComponentInputBinder,
     deps: "invalid",
@@ -1810,14 +1810,14 @@ class RoutedComponentInputBinder {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: RoutedComponentInputBinder
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: RoutedComponentInputBinder,
   decorators: [{
@@ -1833,7 +1833,7 @@ i0.ɵɵngDeclareClassMetadata({
 class ɵEmptyOutletComponent {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: ɵEmptyOutletComponent,
     deps: [],
@@ -1841,7 +1841,7 @@ class ɵEmptyOutletComponent {
   });
   static ɵcmp = i0.ɵɵngDeclareComponent({
     minVersion: "14.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     type: ɵEmptyOutletComponent,
     isStandalone: true,
     selector: "ng-component",
@@ -1862,7 +1862,7 @@ class ɵEmptyOutletComponent {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: ɵEmptyOutletComponent,
   decorators: [{
@@ -3660,7 +3660,7 @@ class TitleStrategy {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: TitleStrategy,
     deps: [],
@@ -3668,7 +3668,7 @@ class TitleStrategy {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: TitleStrategy,
     factory: () => inject(DefaultTitleStrategy)
@@ -3676,7 +3676,7 @@ class TitleStrategy {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: TitleStrategy,
   decorators: [{
@@ -3700,7 +3700,7 @@ class DefaultTitleStrategy extends TitleStrategy {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: DefaultTitleStrategy,
     deps: [{
@@ -3710,7 +3710,7 @@ class DefaultTitleStrategy extends TitleStrategy {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: DefaultTitleStrategy,
     providedIn: 'root'
@@ -3718,7 +3718,7 @@ class DefaultTitleStrategy extends TitleStrategy {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: DefaultTitleStrategy,
   decorators: [{
@@ -3745,32 +3745,34 @@ class RouterConfigLoader {
   onLoadEndListener;
   compiler = inject(Compiler);
   environmentInjector = inject(EnvironmentInjector);
-  loadConfig(route) {
-    let loader = this.configLoaders.get(route);
-    if (loader) {
-      return loader;
-    } else if (route._configLoaded) {
-      return Promise.resolve();
+  load(loaders, route, loadFn) {
+    const existing = loaders.get(route);
+    if (existing) {
+      return existing;
     }
     if (this.onLoadStartListener) {
       this.onLoadStartListener(route);
     }
-    loader = (async () => {
-      try {
-        const loaded = await runInInjectionContext(this.environmentInjector, () => route.loadConfig());
-        const config = await maybeResolveResources(_maybeUnwrapDefaultExport(loaded));
-        if (this.onLoadEndListener) {
-          this.onLoadEndListener(route);
-        }
-        (typeof ngDevMode === 'undefined' || ngDevMode) && validateLoadedConfig(route, config);
-        Object.assign(route, config);
-        route._configLoaded = true;
-      } finally {
-        this.configLoaders.delete(route);
-      }
-    })();
-    this.configLoaders.set(route, loader);
+    const loader = loadFn().finally(() => {
+      loaders.delete(route);
+    });
+    loaders.set(route, loader);
     return loader;
+  }
+  loadConfig(route) {
+    if (route._configLoaded) {
+      return Promise.resolve();
+    }
+    return this.load(this.configLoaders, route, async () => {
+      const loaded = await runInInjectionContext(this.environmentInjector, () => route.loadConfig());
+      const config = await maybeResolveResources(_maybeUnwrapDefaultExport(loaded));
+      if (this.onLoadEndListener) {
+        this.onLoadEndListener(route);
+      }
+      (typeof ngDevMode === 'undefined' || ngDevMode) && validateLoadedConfig(route, config);
+      Object.assign(route, config);
+      route._configLoaded = true;
+    });
   }
   async hydrateRoutes({
     baseInjector,
@@ -3789,62 +3791,40 @@ class RouterConfigLoader {
     }
     return injector;
   }
-  async loadComponent(injector, route) {
-    if (this.componentLoaders.get(route)) {
-      return this.componentLoaders.get(route);
-    } else if (route._loadedComponent) {
+  loadComponent(injector, route) {
+    if (route._loadedComponent) {
       return Promise.resolve(route._loadedComponent);
     }
-    if (this.onLoadStartListener) {
-      this.onLoadStartListener(route);
-    }
-    const loader = (async () => {
-      try {
-        const loaded = await wrapIntoPromise(runInInjectionContext(injector, () => route.loadComponent()));
-        const component = await maybeResolveResources(_maybeUnwrapDefaultExport(loaded));
-        if (this.onLoadEndListener) {
-          this.onLoadEndListener(route);
-        }
-        (typeof ngDevMode === 'undefined' || ngDevMode) && assertStandalone(route.path ?? '', component);
-        route._loadedComponent = component;
-        return component;
-      } finally {
-        this.componentLoaders.delete(route);
+    return this.load(this.componentLoaders, route, async () => {
+      const loaded = await wrapIntoPromise(runInInjectionContext(injector, () => route.loadComponent()));
+      const component = await maybeResolveResources(_maybeUnwrapDefaultExport(loaded));
+      if (this.onLoadEndListener) {
+        this.onLoadEndListener(route);
       }
-    })();
-    this.componentLoaders.set(route, loader);
-    return loader;
+      (typeof ngDevMode === 'undefined' || ngDevMode) && assertStandalone(route.path ?? '', component);
+      route._loadedComponent = component;
+      return component;
+    });
   }
   loadChildren(parentInjector, route, resolveParentInjector) {
-    if (this.childrenLoaders.get(route)) {
-      return this.childrenLoaders.get(route);
-    } else if (route._loadedRoutes) {
+    if (route._loadedRoutes) {
       return Promise.resolve({
         routes: route._loadedRoutes,
         injector: route._loadedInjector,
         factory: route._loadedNgModuleFactory
       });
     }
-    if (this.onLoadStartListener) {
-      this.onLoadStartListener(route);
-    }
-    const loader = (async () => {
-      try {
-        const result = await loadChildren(route, this.compiler, parentInjector, this.onLoadEndListener, this.environmentInjector, resolveParentInjector);
-        route._loadedRoutes = result.routes;
-        route._loadedInjector = result.injector;
-        route._loadedNgModuleFactory = result.factory;
-        return result;
-      } finally {
-        this.childrenLoaders.delete(route);
-      }
-    })();
-    this.childrenLoaders.set(route, loader);
-    return loader;
+    return this.load(this.childrenLoaders, route, async () => {
+      const result = await loadChildren(route, this.compiler, parentInjector, this.onLoadEndListener, this.environmentInjector, resolveParentInjector);
+      route._loadedRoutes = result.routes;
+      route._loadedInjector = result.injector;
+      route._loadedNgModuleFactory = result.factory;
+      return result;
+    });
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: RouterConfigLoader,
     deps: [],
@@ -3852,14 +3832,14 @@ class RouterConfigLoader {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: RouterConfigLoader
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: RouterConfigLoader,
   decorators: [{
@@ -3918,7 +3898,7 @@ async function maybeResolveResources(value) {
 class UrlHandlingStrategy {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: UrlHandlingStrategy,
     deps: [],
@@ -3926,7 +3906,7 @@ class UrlHandlingStrategy {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: UrlHandlingStrategy,
     factory: () => inject(DefaultUrlHandlingStrategy)
@@ -3934,7 +3914,7 @@ class UrlHandlingStrategy {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: UrlHandlingStrategy,
   decorators: [{
@@ -3956,7 +3936,7 @@ class DefaultUrlHandlingStrategy {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: DefaultUrlHandlingStrategy,
     deps: [],
@@ -3964,14 +3944,14 @@ class DefaultUrlHandlingStrategy {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: DefaultUrlHandlingStrategy
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: DefaultUrlHandlingStrategy,
   decorators: [{
@@ -4384,7 +4364,7 @@ class NavigationTransitions {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: NavigationTransitions,
     deps: [],
@@ -4392,14 +4372,14 @@ class NavigationTransitions {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: NavigationTransitions
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: NavigationTransitions,
   decorators: [{
@@ -4490,7 +4470,7 @@ function destroyDetachedRouteHandle(handle) {
 class RouteReuseStrategy {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: RouteReuseStrategy,
     deps: [],
@@ -4498,7 +4478,7 @@ class RouteReuseStrategy {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: RouteReuseStrategy,
     factory: () => inject(DefaultRouteReuseStrategy)
@@ -4506,7 +4486,7 @@ class RouteReuseStrategy {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: RouteReuseStrategy,
   decorators: [{
@@ -4537,7 +4517,7 @@ class BaseRouteReuseStrategy {
 class DefaultRouteReuseStrategy extends BaseRouteReuseStrategy {
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: DefaultRouteReuseStrategy,
     deps: [],
@@ -4545,14 +4525,14 @@ class DefaultRouteReuseStrategy extends BaseRouteReuseStrategy {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: DefaultRouteReuseStrategy
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: DefaultRouteReuseStrategy,
   decorators: [{
@@ -4631,7 +4611,7 @@ class StateManager {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: StateManager,
     deps: [],
@@ -4639,7 +4619,7 @@ class StateManager {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: StateManager,
     factory: () => inject(HistoryStateManager)
@@ -4647,7 +4627,7 @@ class StateManager {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: StateManager,
   decorators: [{
@@ -4772,7 +4752,7 @@ class HistoryStateManager extends StateManager {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: HistoryStateManager,
     deps: [],
@@ -4780,14 +4760,14 @@ class HistoryStateManager extends StateManager {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: HistoryStateManager
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: HistoryStateManager,
   decorators: [{
@@ -5086,7 +5066,7 @@ class Router {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: Router,
     deps: [],
@@ -5094,14 +5074,14 @@ class Router {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.1+sha-8925fa5",
+    version: "22.4.0-next.1+sha-5b16d21",
     ngImport: i0,
     type: Router
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.1+sha-8925fa5",
+  version: "22.4.0-next.1+sha-5b16d21",
   ngImport: i0,
   type: Router,
   decorators: [{
