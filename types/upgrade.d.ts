@@ -1,11 +1,10 @@
 /**
- * @license Angular v22.4.0-next.2+sha-4854ad4
+ * @license Angular v22.4.0-next.2+sha-e78f945
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
 
-import * as i0 from '@angular/core';
-import { ComponentRef } from '@angular/core';
+import { InjectionToken, ComponentRef } from '@angular/core';
 import { UpgradeModule } from '@angular/upgrade/static';
 
 /**
@@ -40,7 +39,7 @@ import { UpgradeModule } from '@angular/upgrade/static';
  * @publicApi
  */
 declare const RouterUpgradeInitializer: {
-    provide: i0.InjectionToken<readonly ((compRef: ComponentRef<any>) => void)[]>;
+    provide: InjectionToken<readonly ((compRef: ComponentRef<any>) => void)[]>;
     multi: boolean;
     useFactory: () => () => void;
 };

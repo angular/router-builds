@@ -1,11 +1,11 @@
 /**
- * @license Angular v22.4.0-next.2+sha-4854ad4
+ * @license Angular v22.4.0-next.2+sha-e78f945
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
 
 import * as i0 from '@angular/core';
-import { InjectionToken, EnvironmentInjector, ComponentRef, EventEmitter, Signal, OnDestroy, OnInit, SimpleChanges, Type, DefaultExport, ProviderToken, Resource, WritableResource, NgModuleFactory, Provider, EnvironmentProviders, OnChanges, Renderer2, ElementRef, AfterContentInit, QueryList, ChangeDetectorRef, ModuleWithProviders } from '@angular/core';
+import { InjectionToken, EnvironmentInjector, ComponentRef, EventEmitter, Signal, OnDestroy, OnInit, InputSignal, SimpleChanges, Type, DefaultExport, ProviderToken, Resource, WritableResource, NgModuleFactory, Provider, EnvironmentProviders, OnChanges, WritableSignal, Renderer2, ElementRef, AfterContentInit, QueryList, ChangeDetectorRef, ModuleWithProviders } from '@angular/core';
 import { Observable } from 'rxjs';
 import { LocationStrategy } from '@angular/common';
 
@@ -86,7 +86,7 @@ declare class RouterEvent {
  * @publicApi
  */
 declare class NavigationStart extends RouterEvent {
-    readonly type = EventType.NavigationStart;
+    readonly type: EventType.NavigationStart;
     /**
      * Identifies the call or event that triggered the navigation.
      * An `imperative` trigger is a call to `router.navigateByUrl()` or `router.navigate()`.
@@ -144,7 +144,7 @@ declare class NavigationStart extends RouterEvent {
 declare class NavigationEnd extends RouterEvent {
     /** @docsNotRequired */
     urlAfterRedirects: string;
-    readonly type = EventType.NavigationEnd;
+    readonly type: EventType.NavigationEnd;
     constructor(
     /** @docsNotRequired */
     id: number, 
@@ -227,7 +227,7 @@ declare class NavigationCancel extends RouterEvent {
      * used in production.
      */
     readonly code?: NavigationCancellationCode | undefined;
-    readonly type = EventType.NavigationCancel;
+    readonly type: EventType.NavigationCancel;
     constructor(
     /** @docsNotRequired */
     id: number, 
@@ -267,7 +267,7 @@ declare class NavigationSkipped extends RouterEvent {
      * used in production.
      */
     readonly code?: NavigationSkippedCode | undefined;
-    readonly type = EventType.NavigationSkipped;
+    readonly type: EventType.NavigationSkipped;
     constructor(
     /** @docsNotRequired */
     id: number, 
@@ -304,7 +304,7 @@ declare class NavigationError extends RouterEvent {
      * `RouterStateSnapshot` was created for the navigation.
      */
     readonly target?: RouterStateSnapshot | undefined;
-    readonly type = EventType.NavigationError;
+    readonly type: EventType.NavigationError;
     constructor(
     /** @docsNotRequired */
     id: number, 
@@ -332,7 +332,7 @@ declare class RoutesRecognized extends RouterEvent {
     urlAfterRedirects: string;
     /** @docsNotRequired */
     state: RouterStateSnapshot;
-    readonly type = EventType.RoutesRecognized;
+    readonly type: EventType.RoutesRecognized;
     constructor(
     /** @docsNotRequired */
     id: number, 
@@ -357,7 +357,7 @@ declare class GuardsCheckStart extends RouterEvent {
     urlAfterRedirects: string;
     /** @docsNotRequired */
     state: RouterStateSnapshot;
-    readonly type = EventType.GuardsCheckStart;
+    readonly type: EventType.GuardsCheckStart;
     constructor(
     /** @docsNotRequired */
     id: number, 
@@ -384,7 +384,7 @@ declare class GuardsCheckEnd extends RouterEvent {
     state: RouterStateSnapshot;
     /** @docsNotRequired */
     shouldActivate: boolean;
-    readonly type = EventType.GuardsCheckEnd;
+    readonly type: EventType.GuardsCheckEnd;
     constructor(
     /** @docsNotRequired */
     id: number, 
@@ -414,7 +414,7 @@ declare class ResolveStart extends RouterEvent {
     urlAfterRedirects: string;
     /** @docsNotRequired */
     state: RouterStateSnapshot;
-    readonly type = EventType.ResolveStart;
+    readonly type: EventType.ResolveStart;
     constructor(
     /** @docsNotRequired */
     id: number, 
@@ -438,7 +438,7 @@ declare class ResolveEnd extends RouterEvent {
     urlAfterRedirects: string;
     /** @docsNotRequired */
     state: RouterStateSnapshot;
-    readonly type = EventType.ResolveEnd;
+    readonly type: EventType.ResolveEnd;
     constructor(
     /** @docsNotRequired */
     id: number, 
@@ -461,7 +461,7 @@ declare class ResolveEnd extends RouterEvent {
 declare class RouteConfigLoadStart {
     /** @docsNotRequired */
     route: Route;
-    readonly type = EventType.RouteConfigLoadStart;
+    readonly type: EventType.RouteConfigLoadStart;
     constructor(
     /** @docsNotRequired */
     route: Route);
@@ -478,7 +478,7 @@ declare class RouteConfigLoadStart {
 declare class RouteConfigLoadEnd {
     /** @docsNotRequired */
     route: Route;
-    readonly type = EventType.RouteConfigLoadEnd;
+    readonly type: EventType.RouteConfigLoadEnd;
     constructor(
     /** @docsNotRequired */
     route: Route);
@@ -496,7 +496,7 @@ declare class RouteConfigLoadEnd {
 declare class ChildActivationStart {
     /** @docsNotRequired */
     snapshot: ActivatedRouteSnapshot;
-    readonly type = EventType.ChildActivationStart;
+    readonly type: EventType.ChildActivationStart;
     constructor(
     /** @docsNotRequired */
     snapshot: ActivatedRouteSnapshot);
@@ -513,7 +513,7 @@ declare class ChildActivationStart {
 declare class ChildActivationEnd {
     /** @docsNotRequired */
     snapshot: ActivatedRouteSnapshot;
-    readonly type = EventType.ChildActivationEnd;
+    readonly type: EventType.ChildActivationEnd;
     constructor(
     /** @docsNotRequired */
     snapshot: ActivatedRouteSnapshot);
@@ -531,7 +531,7 @@ declare class ChildActivationEnd {
 declare class ActivationStart {
     /** @docsNotRequired */
     snapshot: ActivatedRouteSnapshot;
-    readonly type = EventType.ActivationStart;
+    readonly type: EventType.ActivationStart;
     constructor(
     /** @docsNotRequired */
     snapshot: ActivatedRouteSnapshot);
@@ -549,7 +549,7 @@ declare class ActivationStart {
 declare class ActivationEnd {
     /** @docsNotRequired */
     snapshot: ActivatedRouteSnapshot;
-    readonly type = EventType.ActivationEnd;
+    readonly type: EventType.ActivationEnd;
     constructor(
     /** @docsNotRequired */
     snapshot: ActivatedRouteSnapshot);
@@ -570,7 +570,7 @@ declare class Scroll {
     readonly anchor: string | null;
     /** @docsNotRequired */
     readonly scrollBehavior?: "manual" | "after-transition" | undefined;
-    readonly type = EventType.Scroll;
+    readonly type: EventType.Scroll;
     constructor(
     /** @docsNotRequired */
     routerEvent: NavigationEnd | NavigationSkipped, 
@@ -1099,7 +1099,7 @@ declare class RouterOutlet implements OnDestroy, OnInit, RouterOutletContract {
      *
      * When unset, the value of the token is `undefined` by default.
      */
-    readonly routerOutletData: i0.InputSignal<unknown>;
+    readonly routerOutletData: InputSignal<unknown>;
     private parentContexts;
     private location;
     private changeDetector;
@@ -3947,7 +3947,7 @@ declare class RouterLink implements OnChanges, OnDestroy {
     private locationStrategy?;
     private hrefAttributeValue;
     /** @docs-private */
-    protected readonly reactiveHref: i0.WritableSignal<string | null>;
+    protected readonly reactiveHref: WritableSignal<string | null>;
     /**
      * Represents an `href` attribute value applied to a host element,
      * when a host element is an `<a>`/`<area>` tag or a compatible custom
@@ -4057,14 +4057,14 @@ declare class RouterLink implements OnChanges, OnDestroy {
      * @see {@link NavigationBehaviorOptions#browserUrl}
      * @see {@link Router#navigateByUrl}
      */
-    browserUrl: i0.InputSignal<string | UrlTree | undefined>;
+    browserUrl: InputSignal<string | UrlTree | undefined>;
     /**
      * Passed to {@link Router#navigateByUrl} as part of the
      * `NavigationBehaviorOptions`.
      * @see {@link NavigationBehaviorOptions#scroll}
      * @see {@link Router#navigateByUrl}
      */
-    readonly scroll: i0.InputSignal<"after-transition" | "manual" | undefined>;
+    readonly scroll: InputSignal<'after-transition' | 'manual' | undefined>;
     /**
      * Whether a host element is an `<a>`/`<area>` tag or a compatible custom
      * element.
