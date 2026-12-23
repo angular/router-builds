@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.3.4+sha-02c51c5
+ * @license Angular v22.3.4+sha-80f3022
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -85,7 +85,7 @@ declare class RouterTestingHarness {
      *
      * The root component with a `RouterOutlet` created for the harness is used to render `Route`
      * components. The root component is reused within the same test in subsequent calls to
-     * `navigateForTest`.
+     * `navigateByUrl`.
      *
      * When testing `Routes` with a guards that reject the navigation, the `RouterOutlet` might not be
      * activated and the `activatedComponent` may be `null`.
