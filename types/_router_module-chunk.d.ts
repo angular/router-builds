@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.2+sha-04573c9
+ * @license Angular v22.4.0-next.2+sha-eaf2a92
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -3569,7 +3569,7 @@ interface NavigationBehaviorOptions {
      * - When 'after-transition', scrolling will be performed after the `NavigationEnd` event,
      * according to the behavior configured in the router scrolling feature.
      *
-     * @see withInMemoryRouterScroller
+     * @see withInMemoryScrolling
      * @see InMemoryScrollingOptions
      */
     readonly scroll?: 'manual' | 'after-transition';
