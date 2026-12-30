@@ -1,5 +1,5 @@
 /**
- * @license Angular v22.4.0-next.2+sha-712a14a
+ * @license Angular v22.4.0-next.2+sha-92d5fab
  * (c) 2010-2026 Google LLC. https://angular.dev/
  * License: MIT
  */
@@ -148,7 +148,7 @@ class ReactiveRouterState {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: ReactiveRouterState,
     deps: [],
@@ -156,14 +156,14 @@ class ReactiveRouterState {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: ReactiveRouterState
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-712a14a",
+  version: "22.4.0-next.2+sha-92d5fab",
   ngImport: i0,
   type: ReactiveRouterState,
   decorators: [{
@@ -422,7 +422,7 @@ class RouterLink {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: RouterLink,
     deps: [{
@@ -443,7 +443,7 @@ class RouterLink {
   });
   static ɵdir = i0.ɵɵngDeclareDirective({
     minVersion: "17.1.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     type: RouterLink,
     isStandalone: true,
     selector: "[routerLink]",
@@ -555,7 +555,7 @@ class RouterLink {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-712a14a",
+  version: "22.4.0-next.2+sha-92d5fab",
   ngImport: i0,
   type: RouterLink,
   decorators: [{
@@ -774,7 +774,7 @@ class RouterLinkActive {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: RouterLinkActive,
     deps: [{
@@ -790,7 +790,7 @@ class RouterLinkActive {
   });
   static ɵdir = i0.ɵɵngDeclareDirective({
     minVersion: "14.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     type: RouterLinkActive,
     isStandalone: true,
     selector: "[routerLinkActive]",
@@ -814,7 +814,7 @@ class RouterLinkActive {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-712a14a",
+  version: "22.4.0-next.2+sha-92d5fab",
   ngImport: i0,
   type: RouterLinkActive,
   decorators: [{
@@ -1114,7 +1114,7 @@ class PreloadAllModules {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: PreloadAllModules,
     deps: [],
@@ -1122,14 +1122,14 @@ class PreloadAllModules {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: PreloadAllModules
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-712a14a",
+  version: "22.4.0-next.2+sha-92d5fab",
   ngImport: i0,
   type: PreloadAllModules,
   decorators: [{
@@ -1142,7 +1142,7 @@ class NoPreloading {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: NoPreloading,
     deps: [],
@@ -1150,14 +1150,14 @@ class NoPreloading {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: NoPreloading
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-712a14a",
+  version: "22.4.0-next.2+sha-92d5fab",
   ngImport: i0,
   type: NoPreloading,
   decorators: [{
@@ -1237,7 +1237,7 @@ class RouterPreloader {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: RouterPreloader,
     deps: [{
@@ -1253,7 +1253,7 @@ class RouterPreloader {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: RouterPreloader,
     providedIn: 'root'
@@ -1261,7 +1261,7 @@ class RouterPreloader {
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-712a14a",
+  version: "22.4.0-next.2+sha-92d5fab",
   ngImport: i0,
   type: RouterPreloader,
   decorators: [{
@@ -1372,7 +1372,7 @@ class RouterScroller {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: RouterScroller,
     deps: "invalid",
@@ -1380,14 +1380,14 @@ class RouterScroller {
   });
   static ɵprov = i0.ɵɵngDeclareInjectable({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: RouterScroller
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-712a14a",
+  version: "22.4.0-next.2+sha-92d5fab",
   ngImport: i0,
   type: RouterScroller,
   decorators: [{
@@ -1424,6 +1424,7 @@ class NavigationStateManager extends StateManager {
   precommitHandlerSupported = inject(_PRECOMMIT_HANDLER_SUPPORTED);
   activeHistoryEntry = this.navigation.currentEntry;
   currentNavigation = {};
+  pendingTraversalCommit = null;
   nonRouterCurrentEntryChangeSubject = new Subject();
   nonRouterEntryChangeListener;
   get registered() {
@@ -1458,15 +1459,46 @@ class NavigationStateManager extends StateManager {
     if (e instanceof NavigationStart) {
       this.updateStateMemento();
       if (this.precommitHandlerSupported) {
+        if (this.pendingTraversalCommit) {
+          await this.pendingTraversalCommit;
+          if (this.currentNavigation.routerTransition !== transition) {
+            return;
+          }
+        }
         this.maybeCreateNavigationForTransition(transition);
       }
     } else if (e instanceof NavigationSkipped) {
-      this.finishNavigation();
+      if (this.pendingTraversalCommit) {
+        await this.pendingTraversalCommit;
+        if (this.currentNavigation.routerTransition !== transition) {
+          return;
+        }
+        const internalPath = this.createBrowserPath(transition);
+        if (!transition.extras.skipLocationChange && this.location.path(true) !== this.location.normalize(internalPath)) {
+          try {
+            this.maybeCreateNavigationForTransition(transition);
+            await this.currentNavigation.commitUrl?.();
+            if (this.currentNavigation.routerTransition !== transition) {
+              return;
+            }
+            this.activeHistoryEntry = this.navigation.currentEntry;
+          } catch {
+            return;
+          }
+        }
+      }
+      void this.finishNavigation();
       this.commitTransition(transition);
     } else if (e instanceof BeforeRoutesRecognized) {
       transition.routesRecognizeHandler.deferredHandle = new Promise(async resolve => {
         if (this.urlUpdateStrategy === 'eager') {
           try {
+            if (this.pendingTraversalCommit) {
+              await this.pendingTraversalCommit;
+              if (this.currentNavigation.routerTransition !== transition) {
+                return;
+              }
+            }
             this.maybeCreateNavigationForTransition(transition);
             await this.currentNavigation.commitUrl?.();
           } catch {
@@ -1477,6 +1509,12 @@ class NavigationStateManager extends StateManager {
       });
     } else if (e instanceof BeforeActivateRoutes) {
       transition.beforeActivateHandler.deferredHandle = new Promise(async resolve => {
+        if (this.pendingTraversalCommit) {
+          await this.pendingTraversalCommit;
+          if (this.currentNavigation.routerTransition !== transition) {
+            return;
+          }
+        }
         if (this.urlUpdateStrategy === 'deferred') {
           try {
             this.maybeCreateNavigationForTransition(transition);
@@ -1495,7 +1533,7 @@ class NavigationStateManager extends StateManager {
       const redirectingBeforeUrlCommit = e instanceof NavigationCancel && e.code === NavigationCancellationCode.Redirect && !!this.currentNavigation.commitUrl;
       if (redirectingBeforeUrlCommit) {
         if (this.currentNavigation.navigationEvent?.navigationType === 'traverse') {
-          this.finishNavigation();
+          this.pendingTraversalCommit = this.finishNavigation();
         }
         return;
       }
@@ -1549,9 +1587,28 @@ class NavigationStateManager extends StateManager {
     }));
   }
   finishNavigation() {
-    this.currentNavigation.commitUrl?.()?.catch(() => {});
+    const {
+      finished
+    } = this.currentNavigation;
+    const commitPromise = this.currentNavigation.commitUrl?.();
     this.currentNavigation?.resolveHandler?.();
     this.currentNavigation = {};
+    if (!commitPromise && !finished) {
+      return null;
+    }
+    const settled = (async () => {
+      try {
+        await commitPromise;
+      } catch {}
+      try {
+        await finished;
+      } catch {}
+    })().finally(() => {
+      if (this.pendingTraversalCommit === settled) {
+        this.pendingTraversalCommit = null;
+      }
+    });
+    return settled;
   }
   async cancel(transition, cause) {
     this.currentNavigation.rejectNavigateEvent?.();
@@ -1562,6 +1619,12 @@ class NavigationStateManager extends StateManager {
         this.resetInternalState(transition.finalUrl, false);
       }
       return;
+    }
+    if (this.pendingTraversalCommit) {
+      await this.pendingTraversalCommit;
+      if (this.currentNavigation !== clearedState) {
+        return;
+      }
     }
     const isTraversalReset = this.canceledNavigationResolution === 'computed' && this.navigation.currentEntry.key !== this.activeHistoryEntry.key;
     this.resetInternalState(transition.finalUrl, isTraversalReset);
@@ -1632,7 +1695,7 @@ class NavigationStateManager extends StateManager {
       }
       this.currentNavigation.routerTransition?.abort();
       if (!this.registered) {
-        this.finishNavigation();
+        void this.finishNavigation();
         return;
       }
     }
@@ -1676,19 +1739,38 @@ class NavigationStateManager extends StateManager {
       this.currentNavigation.removeAbortListener?.();
       resolveHandler();
     };
+    const {
+      promise: transitionFinishedPromise,
+      resolve: resolveTransitionFinished
+    } = _promiseWithResolvers();
+    event.signal.addEventListener('abort', () => resolveTransitionFinished(), {
+      once: true
+    });
+    transitionFinishedPromise.catch(() => {});
+    this.currentNavigation.finished = transitionFinishedPromise;
     handlerPromise.catch(() => {});
     precommitHandlerPromise.catch(() => {});
-    interceptOptions.handler = () => handlerPromise;
+    interceptOptions.handler = () => {
+      resolveTransitionFinished(this.navigation.transition?.finished);
+      return handlerPromise;
+    };
     if (this.deferredCommitSupported(event)) {
       const isTraverse = event.navigationType === 'traverse';
-      const redirect = new Promise(resolve => {
-        interceptOptions.precommitHandler = controller => {
-          if (!isTraverse) {
-            resolve(controller.redirect.bind(controller));
-          }
-          return precommitHandlerPromise;
-        };
+      const {
+        promise: redirect,
+        resolve: resolveRedirect,
+        reject: rejectRedirect
+      } = _promiseWithResolvers();
+      redirect.catch(() => {});
+      event.signal.addEventListener('abort', () => rejectRedirect(event.signal.reason), {
+        once: true
       });
+      interceptOptions.precommitHandler = controller => {
+        if (!isTraverse) {
+          resolveRedirect(controller.redirect.bind(controller));
+        }
+        return precommitHandlerPromise;
+      };
       this.currentNavigation.commitUrl = async () => {
         this.currentNavigation.commitUrl = undefined;
         const transition = this.currentNavigation.routerTransition;
@@ -1764,7 +1846,7 @@ class NavigationStateManager extends StateManager {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: NavigationStateManager,
     deps: [],
@@ -1772,14 +1854,14 @@ class NavigationStateManager extends StateManager {
   });
   static ɵprov = i0.ɵɵngDeclareService({
     minVersion: "22.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: NavigationStateManager
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-712a14a",
+  version: "22.4.0-next.2+sha-92d5fab",
   ngImport: i0,
   type: NavigationStateManager,
   decorators: [{
@@ -2073,7 +2155,7 @@ class RouterModule {
   }
   static ɵfac = i0.ɵɵngDeclareFactory({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: RouterModule,
     deps: [],
@@ -2081,7 +2163,7 @@ class RouterModule {
   });
   static ɵmod = i0.ɵɵngDeclareNgModule({
     minVersion: "14.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: RouterModule,
     imports: [RouterOutlet, RouterLink, RouterLinkActive, _EmptyOutletComponent],
@@ -2089,14 +2171,14 @@ class RouterModule {
   });
   static ɵinj = i0.ɵɵngDeclareInjector({
     minVersion: "12.0.0",
-    version: "22.4.0-next.2+sha-712a14a",
+    version: "22.4.0-next.2+sha-92d5fab",
     ngImport: i0,
     type: RouterModule
   });
 }
 i0.ɵɵngDeclareClassMetadata({
   minVersion: "12.0.0",
-  version: "22.4.0-next.2+sha-712a14a",
+  version: "22.4.0-next.2+sha-92d5fab",
   ngImport: i0,
   type: RouterModule,
   decorators: [{
